@@ -1,0 +1,37 @@
+# Python bytecode
+*.pyc
+__pycache__/
+
+# Virtual environments
+venv/
+env/
+.venv/
+new_env/
+
+# Django stuff
+*.sqlite3
+db.sqlite3
+/media/
+*.log
+
+# Migrations (agar chaho manually track na karna)
+*/migrations/*.pyc
+*/migrations/__pycache__/
+*/migrations/000*.py
+
+# VSCode / IDE
+.vscode/
+.idea/
+
+# Mac / Windows system files
+.DS_Store
+Thumbs.db
+
+# Pytest / testing
+.pytest_cache/
+
+# Env files
+.env
+
+# Static / collected files
+/staticfiles/
